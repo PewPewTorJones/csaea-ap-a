@@ -18,5 +18,12 @@ public class ArrayListsTester {
         ArrayLists.replaceAll(animals, "pangolin", "platypus");
         System.out.println("After replacement: " + animals);
         ArrayLists.numberUtilities();
+        ArrayLists.membershipCheck(animals);
+        ArrayLists.copyList();
+        ArrayLists.removeShortNames(animals);
+        ArrayLists.removeAll(animals, "cat");
+        System.out.println("After removing all instances of 'cat': " + animals);
+        ArrayList<String> longNames = ArrayLists.longNames(animals);
+        System.out.println("Long names: " + longNames);
     }
 }
